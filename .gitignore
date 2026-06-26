@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local secrets / config
+.env
+config.json
+
+# Generated traces (keep one curated sample by force-adding it)
+runs/
