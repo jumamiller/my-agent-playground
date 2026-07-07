@@ -1,0 +1,281 @@
+{
+  "request": "We need a better way to track who is the right person to contact in each country.",
+  "system_context": "A Government CRM system used in Operations and Country Engagement. It is the central record of relationships between the organization and its government counterparts: country representatives, ministry contacts, project leads, and mission delegates. It tracks contact details, engagement history, project affiliations, and active missions across ~100 member countries. Users include regional coordinators, project managers, and executive-level staff. Some contact records carry diplomatic or confidentiality considerations.",
+  "termination_reason": "converged_stall",
+  "rounds": 3,
+  "open_issue_history": [
+    2,
+    2,
+    2
+  ],
+  "transcript": [
+    {
+      "role": "proposer",
+      "round": 1,
+      "content": {
+        "scope": {
+          "in": [
+            "A feature to create and manage a designated 'primary contact' for each country within the CRM system.",
+            "A user interface element that allows users to easily view and edit the primary contact for each country.",
+            "A search functionality to filter and identify primary contacts by country, role, or project affiliation.",
+            "Integration of a notification system to alert users when a primary contact is updated or changed."
+          ],
+          "out": [
+            "Automated suggestions for primary contacts based on engagement history or project involvement.",
+            "A comprehensive history of all past contacts for each country."
+          ]
+        },
+        "assumptions": [
+          {
+            "id": "A1",
+            "text": "Users need a clear and accessible way to identify the primary contact for each country.",
+            "confidence": 0.9
+          },
+          {
+            "id": "A2",
+            "text": "The primary contact will be a single individual per country, simplifying the contact management process.",
+            "confidence": 0.8
+          },
+          {
+            "id": "A3",
+            "text": "Changes to primary contacts should be communicated to relevant users to maintain up-to-date information.",
+            "confidence": 0.85
+          }
+        ],
+        "success_criteria": [
+          "Users can successfully identify and contact the designated primary contact for each country within 2 clicks.",
+          "At least 80% of users report satisfaction with the new contact tracking feature in a post-implementation survey.",
+          "The notification system successfully alerts users of primary contact changes within 24 hours of the update."
+        ],
+        "responses_to_challenges": [],
+        "confidence": 0.85
+      }
+    },
+    {
+      "role": "critic",
+      "round": 1,
+      "content": {
+        "assessment": "The scope includes a feature for managing primary contacts, but there are still ambiguities that need clarification. Specifically, the definition of 'primary contact' and the implications of changes to these contacts require further exploration.",
+        "challenges": [
+          {
+            "id": "C1",
+            "issue": "What criteria determine who is considered the 'primary contact' for each country? Does this include roles, responsibilities, or specific project involvement?",
+            "severity": "high",
+            "status": "open"
+          },
+          {
+            "id": "C2",
+            "issue": "What happens if a primary contact leaves or changes roles? How will the system handle these transitions to ensure continuity?",
+            "severity": "high",
+            "status": "open"
+          }
+        ],
+        "verdict": "CONTINUE",
+        "confidence": 0.85
+      }
+    },
+    {
+      "role": "proposer",
+      "round": 2,
+      "content": {
+        "scope": {
+          "in": [
+            "A feature to create and manage a designated 'primary contact' for each country within the CRM system.",
+            "A user interface element that allows users to easily view and edit the primary contact for each country.",
+            "A search functionality to filter and identify primary contacts by country, role, or project affiliation.",
+            "Integration of a notification system to alert users when a primary contact is updated or changed."
+          ],
+          "out": [
+            "Automated suggestions for primary contacts based on engagement history or project involvement.",
+            "A comprehensive history of all past contacts for each country."
+          ]
+        },
+        "assumptions": [
+          {
+            "id": "A1",
+            "text": "Users need a clear and accessible way to identify the primary contact for each country.",
+            "confidence": 0.9
+          },
+          {
+            "id": "A2",
+            "text": "The primary contact will be a single individual per country, simplifying the contact management process.",
+            "confidence": 0.8
+          },
+          {
+            "id": "A3",
+            "text": "Changes to primary contacts should be communicated to relevant users to maintain up-to-date information.",
+            "confidence": 0.85
+          },
+          {
+            "id": "A4",
+            "text": "The primary contact will be determined based on their role and responsibilities within the organization, specifically focusing on their engagement with the country.",
+            "confidence": 0.75
+          }
+        ],
+        "success_criteria": [
+          "Users can successfully identify and contact the designated primary contact for each country within 2 clicks.",
+          "At least 80% of users report satisfaction with the new contact tracking feature in a post-implementation survey.",
+          "The notification system successfully alerts users of primary contact changes within 24 hours of the update.",
+          "The system will have a clear protocol for designating a new primary contact when the current contact leaves or changes roles."
+        ],
+        "responses_to_challenges": [
+          {
+            "id": "C1",
+            "stance": "revise",
+            "reasoning": "I will revise the assumptions to clarify that the primary contact will be determined based on their role and responsibilities, particularly focusing on their engagement with the country."
+          },
+          {
+            "id": "C2",
+            "stance": "revise",
+            "reasoning": "I will revise the success criteria to include a clear protocol for designating a new primary contact when the current contact leaves or changes roles, ensuring continuity in contact management."
+          }
+        ],
+        "confidence": 0.85
+      }
+    },
+    {
+      "role": "critic",
+      "round": 2,
+      "content": {
+        "assessment": "The Proposer has provided clarification on how the primary contact is determined and introduced a protocol for handling transitions. However, the specifics of the transition protocol and the criteria for determining the primary contact still require further detail to ensure clarity in scope.",
+        "challenges": [
+          {
+            "id": "C1",
+            "issue": "What specific roles or responsibilities will be considered when determining the 'primary contact' for each country? Are there any specific criteria or guidelines that will be used?",
+            "severity": "high",
+            "status": "open"
+          },
+          {
+            "id": "C2",
+            "issue": "What will the clear protocol entail for designating a new primary contact when the current contact leaves or changes roles? How will this protocol be communicated to users?",
+            "severity": "high",
+            "status": "open"
+          }
+        ],
+        "verdict": "CONTINUE",
+        "confidence": 0.8
+      }
+    },
+    {
+      "role": "proposer",
+      "round": 3,
+      "content": {
+        "scope": {
+          "in": [
+            "A feature to create and manage a designated 'primary contact' for each country within the CRM system.",
+            "A user interface element that allows users to easily view and edit the primary contact for each country.",
+            "A search functionality to filter and identify primary contacts by country, role, or project affiliation.",
+            "Integration of a notification system to alert users when a primary contact is updated or changed."
+          ],
+          "out": [
+            "Automated suggestions for primary contacts based on engagement history or project involvement.",
+            "A comprehensive history of all past contacts for each country."
+          ]
+        },
+        "assumptions": [
+          {
+            "id": "A1",
+            "text": "Users need a clear and accessible way to identify the primary contact for each country.",
+            "confidence": 0.9
+          },
+          {
+            "id": "A2",
+            "text": "The primary contact will be a single individual per country, simplifying the contact management process.",
+            "confidence": 0.8
+          },
+          {
+            "id": "A3",
+            "text": "Changes to primary contacts should be communicated to relevant users to maintain up-to-date information.",
+            "confidence": 0.85
+          },
+          {
+            "id": "A4",
+            "text": "The primary contact will be determined based on their role and responsibilities within the organization, specifically focusing on their engagement with the country.",
+            "confidence": 0.75
+          }
+        ],
+        "success_criteria": [
+          "Users can successfully identify and contact the designated primary contact for each country within 2 clicks.",
+          "At least 80% of users report satisfaction with the new contact tracking feature in a post-implementation survey.",
+          "The notification system successfully alerts users of primary contact changes within 24 hours of the update.",
+          "The system will have a clear protocol for designating a new primary contact when the current contact leaves or changes roles."
+        ],
+        "responses_to_challenges": [
+          {
+            "id": "C1",
+            "stance": "revise",
+            "reasoning": "I will revise the assumptions to include specific criteria for determining the primary contact, which will focus on their role in relation to country engagement, such as being the main liaison for diplomatic relations or project management."
+          },
+          {
+            "id": "C2",
+            "stance": "revise",
+            "reasoning": "I will revise the success criteria to specify that the protocol for designating a new primary contact will involve notifying users of the change, providing a clear guideline on how the new contact is selected, and ensuring that this information is communicated through the notification system."
+          }
+        ],
+        "confidence": 0.8
+      }
+    },
+    {
+      "role": "critic",
+      "round": 3,
+      "content": {
+        "assessment": "The Proposer has made attempts to clarify the criteria for determining the primary contact and the protocol for handling transitions. However, the specifics of the criteria for determining the primary contact and the detailed steps of the transition protocol still need to be articulated clearly to ensure comprehensive understanding and implementation.",
+        "challenges": [
+          {
+            "id": "C1",
+            "issue": "What specific roles or responsibilities will be considered when determining the 'primary contact' for each country? Are there any specific criteria or guidelines that will be used?",
+            "severity": "high",
+            "status": "open"
+          },
+          {
+            "id": "C2",
+            "issue": "What will the clear protocol entail for designating a new primary contact when the current contact leaves or changes roles? How will this protocol be communicated to users?",
+            "severity": "high",
+            "status": "open"
+          }
+        ],
+        "verdict": "CONTINUE",
+        "confidence": 0.75
+      }
+    }
+  ],
+  "decision_document": {
+    "title": "Decision Document on Primary Contact Management Feature for Government CRM System",
+    "agreed_scope": {
+      "included": [
+        "A feature to create and manage a designated 'primary contact' for each country within the CRM system.",
+        "A user interface element that allows users to easily view and edit the primary contact for each country.",
+        "A search functionality to filter and identify primary contacts by country, role, or project affiliation.",
+        "Integration of a notification system to alert users when a primary contact is updated or changed."
+      ],
+      "excluded": [
+        "Automated suggestions for primary contacts based on engagement history or project involvement.",
+        "A comprehensive history of all past contacts for each country."
+      ]
+    },
+    "surfaced_assumptions": [
+      {
+        "assumption": "Users need a clear and accessible way to identify the primary contact for each country.",
+        "status": "accepted"
+      },
+      {
+        "assumption": "The primary contact will be a single individual per country, simplifying the contact management process.",
+        "status": "accepted"
+      },
+      {
+        "assumption": "Changes to primary contacts should be communicated to relevant users to maintain up-to-date information.",
+        "status": "accepted"
+      },
+      {
+        "assumption": "The primary contact will be determined based on their role and responsibilities within the organization, specifically focusing on their engagement with the country.",
+        "status": "challenged_open"
+      }
+    ],
+    "open_questions": [
+      "What specific roles or responsibilities will be considered when determining the 'primary contact' for each country? Are there any specific criteria or guidelines that will be used?",
+      "What will the clear protocol entail for designating a new primary contact when the current contact leaves or changes roles? How will this protocol be communicated to users?"
+    ],
+    "termination_reason": "converged_stall",
+    "confidence": 0.75
+  }
+}

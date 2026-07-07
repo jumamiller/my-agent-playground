@@ -1,0 +1,201 @@
+{
+  "request": "The CRM should alert us when our relationship with a country goes cold.",
+  "system_context": "A Government CRM system used in Operations and Country Engagement. It is the central record of relationships between the organization and its government counterparts: country representatives, ministry contacts, project leads, and mission delegates. It tracks contact details, engagement history, project affiliations, and active missions across ~100 member countries. Users include regional coordinators, project managers, and executive-level staff. Some contact records carry diplomatic or confidentiality considerations.",
+  "termination_reason": "critic_satisfied",
+  "rounds": 2,
+  "open_issue_history": [
+    3,
+    0
+  ],
+  "transcript": [
+    {
+      "role": "proposer",
+      "round": 1,
+      "content": {
+        "scope": {
+          "in": [
+            "Implement an alert system that notifies users when there has been no engagement with a country for a specified period (e.g., 6 months).",
+            "Allow users to customize the engagement period threshold for alerts on a per-country basis.",
+            "Provide a summary report of countries that have gone cold, including last engagement date and reason (if available)."
+          ],
+          "out": [
+            "Implement alerts for individual contacts within a country rather than at the country level.",
+            "Include automatic engagement suggestions or actions in response to the alerts."
+          ]
+        },
+        "assumptions": [
+          {
+            "id": "A1",
+            "text": "Users need to be notified when engagement with a country has not occurred for a significant amount of time.",
+            "confidence": 0.9
+          },
+          {
+            "id": "A2",
+            "text": "The definition of 'cold' engagement can be quantified by a specific time period without activity.",
+            "confidence": 0.8
+          },
+          {
+            "id": "A3",
+            "text": "Users prefer a customizable alert system that allows them to set their own thresholds for engagement.",
+            "confidence": 0.7
+          }
+        ],
+        "success_criteria": [
+          "At least 80% of users find the alert system useful in identifying countries with whom engagement has lapsed.",
+          "Users successfully customize their engagement thresholds for at least 70% of the countries they monitor.",
+          "The system generates accurate reports of cold relationships at least 90% of the time."
+        ],
+        "responses_to_challenges": [],
+        "confidence": 0.8
+      }
+    },
+    {
+      "role": "critic",
+      "round": 1,
+      "content": {
+        "assessment": "The scope of the alert system requires further clarification on the definition of 'cold' engagement and the implications of customizable thresholds. Additionally, the handling of diplomatic or confidential contacts in relation to these alerts needs to be addressed.",
+        "challenges": [
+          {
+            "id": "C1",
+            "issue": "What specific time period defines 'cold' engagement for the alert system? Is 6 months a standard, or could it vary significantly based on country or context?",
+            "severity": "high",
+            "status": "open"
+          },
+          {
+            "id": "C2",
+            "issue": "How will the system handle diplomatic or confidential contacts when determining engagement status? Are there any restrictions on alerting users about these contacts?",
+            "severity": "high",
+            "status": "open"
+          },
+          {
+            "id": "C3",
+            "issue": "What level of customization will be allowed for the engagement period threshold? Will users be able to set different thresholds for different countries, and how will this be managed?",
+            "severity": "medium",
+            "status": "open"
+          }
+        ],
+        "verdict": "CONTINUE",
+        "confidence": 0.5
+      }
+    },
+    {
+      "role": "proposer",
+      "round": 2,
+      "content": {
+        "scope": {
+          "in": [
+            "Implement an alert system that notifies users when there has been no engagement with a country for a specified period (e.g., 6 months).",
+            "Allow users to customize the engagement period threshold for alerts on a per-country basis.",
+            "Provide a summary report of countries that have gone cold, including last engagement date and reason (if available)."
+          ],
+          "out": [
+            "Implement alerts for individual contacts within a country rather than at the country level.",
+            "Include automatic engagement suggestions or actions in response to the alerts."
+          ]
+        },
+        "assumptions": [
+          {
+            "id": "A1",
+            "text": "Users need to be notified when engagement with a country has not occurred for a significant amount of time.",
+            "confidence": 0.9
+          },
+          {
+            "id": "A2",
+            "text": "The definition of 'cold' engagement can be quantified by a specific time period without activity.",
+            "confidence": 0.8
+          },
+          {
+            "id": "A3",
+            "text": "Users prefer a customizable alert system that allows them to set their own thresholds for engagement.",
+            "confidence": 0.7
+          }
+        ],
+        "success_criteria": [
+          "At least 80% of users find the alert system useful in identifying countries with whom engagement has lapsed.",
+          "Users successfully customize their engagement thresholds for at least 70% of the countries they monitor.",
+          "The system generates accurate reports of cold relationships at least 90% of the time."
+        ],
+        "responses_to_challenges": [
+          {
+            "id": "C1",
+            "stance": "revise",
+            "reasoning": "To clarify the definition of 'cold' engagement, I propose revising the specified period to allow users to set a default threshold of 6 months while also enabling them to adjust it based on the country context, ensuring flexibility in the definition of cold engagement."
+          },
+          {
+            "id": "C2",
+            "stance": "defend",
+            "reasoning": "The handling of diplomatic or confidential contacts will be an open question for humans. As such, the system will not automatically include these contacts in the engagement status unless specific permissions are granted, ensuring that sensitive information is protected."
+          },
+          {
+            "id": "C3",
+            "stance": "revise",
+            "reasoning": "I will revise the customization details to specify that users will be able to set different thresholds for different countries, and the system will provide a user-friendly interface to manage these customizations."
+          }
+        ],
+        "confidence": 0.7
+      }
+    },
+    {
+      "role": "critic",
+      "round": 2,
+      "content": {
+        "assessment": "The Proposer's revisions provide more clarity on the definition of 'cold' engagement and the customization of thresholds. However, the handling of diplomatic or confidential contacts remains a significant concern that needs to be addressed. The proposal to defer this to human decision-makers is appropriate, but it leaves an important aspect of the scope unresolved.",
+        "challenges": [
+          {
+            "id": "C1",
+            "issue": "What specific time period defines 'cold' engagement for the alert system? Is 6 months a standard, or could it vary significantly based on country or context?",
+            "severity": "high",
+            "status": "resolved"
+          },
+          {
+            "id": "C2",
+            "issue": "How will the system handle diplomatic or confidential contacts when determining engagement status? Are there any restrictions on alerting users about these contacts?",
+            "severity": "high",
+            "status": "deferred_to_human"
+          },
+          {
+            "id": "C3",
+            "issue": "What level of customization will be allowed for the engagement period threshold? Will users be able to set different thresholds for different countries, and how will this be managed?",
+            "severity": "medium",
+            "status": "resolved"
+          }
+        ],
+        "verdict": "CONTINUE",
+        "confidence": 0.8
+      }
+    }
+  ],
+  "decision_document": {
+    "title": "Decision Document for CRM Alert System Feature",
+    "agreed_scope": {
+      "included": [
+        "Implement an alert system that notifies users when there has been no engagement with a country for a specified period (e.g., 6 months).",
+        "Allow users to customize the engagement period threshold for alerts on a per-country basis.",
+        "Provide a summary report of countries that have gone cold, including last engagement date and reason (if available)."
+      ],
+      "excluded": [
+        "Implement alerts for individual contacts within a country rather than at the country level.",
+        "Include automatic engagement suggestions or actions in response to the alerts."
+      ]
+    },
+    "surfaced_assumptions": [
+      {
+        "assumption": "Users need to be notified when engagement with a country has not occurred for a significant amount of time.",
+        "status": "accepted"
+      },
+      {
+        "assumption": "The definition of 'cold' engagement can be quantified by a specific time period without activity.",
+        "status": "revised"
+      },
+      {
+        "assumption": "Users prefer a customizable alert system that allows them to set their own thresholds for engagement.",
+        "status": "revised"
+      }
+    ],
+    "open_questions": [
+      "How will the system handle diplomatic or confidential contacts when determining engagement status? Are there any restrictions on alerting users about these contacts?"
+    ],
+    "termination_reason": "critic_satisfied",
+    "confidence": 0.8
+  }
+}

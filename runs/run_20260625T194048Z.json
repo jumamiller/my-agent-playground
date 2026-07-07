@@ -1,0 +1,210 @@
+{
+  "request": "The CRM should alert us when our relationship with a country goes cold.",
+  "system_context": "A Government CRM system used in Operations and Country Engagement. It is the central record of relationships between the organization and its government counterparts: country representatives, ministry contacts, project leads, and mission delegates. It tracks contact details, engagement history, project affiliations, and active missions across ~100 member countries. Users include regional coordinators, project managers, and executive-level staff. Some contact records carry diplomatic or confidentiality considerations.",
+  "termination_reason": "critic_satisfied",
+  "rounds": 2,
+  "open_issue_history": [
+    3,
+    0
+  ],
+  "transcript": [
+    {
+      "role": "proposer",
+      "round": 1,
+      "content": {
+        "scope": {
+          "in": [
+            "Implement a notification system that alerts users when there has been no engagement with a country for a specified period (e.g., 6 months).",
+            "Allow users to configure the engagement period threshold for notifications.",
+            "Provide a summary dashboard that displays countries with cold relationships based on the defined engagement criteria."
+          ],
+          "out": [
+            "Include alerts for countries with ongoing active missions or projects, as these should not be considered cold.",
+            "Track reasons for engagement lapses or categorize the types of engagement (e.g., meetings, emails) in the initial implementation."
+          ]
+        },
+        "assumptions": [
+          {
+            "id": "A1",
+            "text": "Users need to define what constitutes a 'cold' relationship based on the duration of no engagement.",
+            "confidence": 0.9
+          },
+          {
+            "id": "A2",
+            "text": "The notification system will be used by regional coordinators and project managers primarily.",
+            "confidence": 0.8
+          },
+          {
+            "id": "A3",
+            "text": "Engagement history is accurately maintained and updated in the CRM for the system to determine relationship status.",
+            "confidence": 0.85
+          }
+        ],
+        "success_criteria": [
+          "At least 80% of users report that the notification system effectively identifies cold relationships within the first 3 months of use.",
+          "Users can successfully configure their engagement period threshold without technical assistance.",
+          "The summary dashboard is accessed by at least 50% of users regularly (monthly) after implementation."
+        ],
+        "responses_to_challenges": [],
+        "confidence": 0.85
+      }
+    },
+    {
+      "role": "critic",
+      "round": 1,
+      "content": {
+        "assessment": "The scope of the feature request still contains some ambiguity regarding the definition of 'cold' relationships and the specific engagement criteria that will be used to determine this status. Additionally, the handling of diplomatic or confidentiality considerations in the alert system needs clarification.",
+        "challenges": [
+          {
+            "id": "C1",
+            "issue": "What specific duration of no engagement constitutes a 'cold' relationship? Is the 6-month threshold a fixed standard or can it be adjusted by users?",
+            "severity": "high",
+            "status": "open"
+          },
+          {
+            "id": "C2",
+            "issue": "What types of engagement will be considered in determining whether a relationship is cold? Will it include all forms of communication or only specific types?",
+            "severity": "medium",
+            "status": "open"
+          },
+          {
+            "id": "C3",
+            "issue": "How will the system handle diplomatic or confidentiality considerations when alerting users about cold relationships?",
+            "severity": "high",
+            "status": "open"
+          }
+        ],
+        "verdict": "CONTINUE",
+        "confidence": 0.65
+      }
+    },
+    {
+      "role": "proposer",
+      "round": 2,
+      "content": {
+        "scope": {
+          "in": [
+            "Implement a notification system that alerts users when there has been no engagement with a country for a specified period (e.g., 6 months).",
+            "Allow users to configure the engagement period threshold for notifications.",
+            "Provide a summary dashboard that displays countries with cold relationships based on the defined engagement criteria."
+          ],
+          "out": [
+            "Include alerts for countries with ongoing active missions or projects, as these should not be considered cold.",
+            "Track reasons for engagement lapses or categorize the types of engagement (e.g., meetings, emails) in the initial implementation."
+          ]
+        },
+        "assumptions": [
+          {
+            "id": "A1",
+            "text": "Users need to define what constitutes a 'cold' relationship based on the duration of no engagement.",
+            "confidence": 0.9
+          },
+          {
+            "id": "A2",
+            "text": "The notification system will be used by regional coordinators and project managers primarily.",
+            "confidence": 0.8
+          },
+          {
+            "id": "A3",
+            "text": "Engagement history is accurately maintained and updated in the CRM for the system to determine relationship status.",
+            "confidence": 0.85
+          },
+          {
+            "id": "A4",
+            "text": "The 6-month threshold is a starting point and can be adjusted by users based on their preferences.",
+            "confidence": 0.85
+          }
+        ],
+        "success_criteria": [
+          "At least 80% of users report that the notification system effectively identifies cold relationships within the first 3 months of use.",
+          "Users can successfully configure their engagement period threshold without technical assistance.",
+          "The summary dashboard is accessed by at least 50% of users regularly (monthly) after implementation."
+        ],
+        "responses_to_challenges": [
+          {
+            "id": "C1",
+            "stance": "revise",
+            "reasoning": "The duration of no engagement that constitutes a 'cold' relationship will be adjustable by users, with 6 months as the default setting. This allows flexibility for users to define their thresholds."
+          },
+          {
+            "id": "C2",
+            "stance": "revise",
+            "reasoning": "The system will consider all forms of engagement, including meetings, emails, and other communications, to determine if a relationship is cold. This provides a comprehensive view of engagement."
+          },
+          {
+            "id": "C3",
+            "stance": "defend",
+            "reasoning": "Handling of diplomatic or confidentiality considerations will be an open question for humans. The system will ensure that alerts do not compromise sensitive information, but the specific mechanisms for this will require further policy decisions."
+          }
+        ],
+        "confidence": 0.75
+      }
+    },
+    {
+      "role": "critic",
+      "round": 2,
+      "content": {
+        "assessment": "The Proposer has clarified the duration of no engagement that constitutes a 'cold' relationship and the types of engagement considered. However, the handling of diplomatic or confidentiality considerations remains unresolved and requires further policy decisions.",
+        "challenges": [
+          {
+            "id": "C1",
+            "issue": "What specific duration of no engagement constitutes a 'cold' relationship? Is the 6-month threshold a fixed standard or can it be adjusted by users?",
+            "severity": "high",
+            "status": "resolved"
+          },
+          {
+            "id": "C2",
+            "issue": "What types of engagement will be considered in determining whether a relationship is cold? Will it include all forms of communication or only specific types?",
+            "severity": "medium",
+            "status": "resolved"
+          },
+          {
+            "id": "C3",
+            "issue": "How will the system handle diplomatic or confidentiality considerations when alerting users about cold relationships?",
+            "severity": "high",
+            "status": "deferred_to_human"
+          }
+        ],
+        "verdict": "CONTINUE",
+        "confidence": 0.85
+      }
+    }
+  ],
+  "decision_document": {
+    "title": "Decision Document for CRM Cold Relationship Notification Feature",
+    "agreed_scope": {
+      "included": [
+        "Implement a notification system that alerts users when there has been no engagement with a country for a specified period (e.g., 6 months).",
+        "Allow users to configure the engagement period threshold for notifications.",
+        "Provide a summary dashboard that displays countries with cold relationships based on the defined engagement criteria."
+      ],
+      "excluded": [
+        "Include alerts for countries with ongoing active missions or projects, as these should not be considered cold.",
+        "Track reasons for engagement lapses or categorize the types of engagement (e.g., meetings, emails) in the initial implementation."
+      ]
+    },
+    "surfaced_assumptions": [
+      {
+        "assumption": "Users need to define what constitutes a 'cold' relationship based on the duration of no engagement.",
+        "status": "accepted"
+      },
+      {
+        "assumption": "The notification system will be used by regional coordinators and project managers primarily.",
+        "status": "accepted"
+      },
+      {
+        "assumption": "Engagement history is accurately maintained and updated in the CRM for the system to determine relationship status.",
+        "status": "accepted"
+      },
+      {
+        "assumption": "The 6-month threshold is a starting point and can be adjusted by users based on their preferences.",
+        "status": "accepted"
+      }
+    ],
+    "open_questions": [
+      "How will the system handle diplomatic or confidentiality considerations when alerting users about cold relationships?"
+    ],
+    "termination_reason": "critic_satisfied",
+    "confidence": 0.75
+  }
+}
